@@ -1,0 +1,629 @@
+.login_box,
+.signup_box,
+.forgot_pass,
+.setting_popup {
+    border: 0.25rem solid var(--xanh_la_cay);
+}
+
+/*++++++++++++++++++++++++++ BOX LOGIN +++++++++++++++++++++++++++++++++++++++*/
+.login_box {
+    position: absolute;
+    width: 30vw;
+    min-width: 300px;
+    z-index: -1;
+    top: 15%;
+    background-color: black;
+    border-radius: 1rem;
+    padding: 2.5vw 5vw;
+    opacity: 0;
+    scale: 0.1;
+}
+
+.login_box.isactive,
+.signup_box.isactive,
+.forgot_pass.isactive {
+    scale: 1;
+    z-index: 2;
+    opacity: 1;
+}
+
+.title {
+    font-size: calc(var(--size_chu) * 2);
+    margin: 0 auto 30px;
+}
+
+.login_variable {
+    margin-left: 0;
+    margin-bottom: 2.5px;
+}
+
+.login_box input,
+.signup_box input,
+.footer input,
+.forgot_pass input {
+    padding: 5px 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.login_box input:focus,
+.signup_box input:focus,
+.footer input:focus,
+.forgot_pass input:focus,
+.footer textarea:focus {
+    outline: 2px solid var(--xanh_la_cay);
+    border: none;
+}
+
+.pass {
+    width: 100%;
+    position: relative;
+}
+
+.pass input {
+    width: 93%;
+}
+
+#appear_pass {
+    font-size: 75%;
+    position: absolute;
+    top: 25%;
+    right: 5%;
+}
+
+#appear_pass:hover {
+    cursor: pointer;
+}
+
+.sign_up_link,
+.log_in_link {
+    width: 100%;
+    justify-content: center;
+    margin: 15px 0;
+}
+
+#forgotpass_link {
+    width: 100%;
+    text-align: center;
+}
+
+#forgotpass_link>span:hover {
+    cursor: pointer;
+    color: var(--xanh_la_cay);
+}
+
+#signup_link,
+#login_link {
+    text-decoration: none;
+    margin-left: 5px;
+    color: var(--xanh_la_cay);
+    font-weight: 600;
+}
+
+.login_btn {
+    height: 40px;
+    outline: 2px solid var(--xanh_la_cay);
+    border: none;
+    border-radius: 5px;
+    background-color: white;
+    margin-top: 5%;
+    color: var(--xanh_la_cay);
+}
+
+.login_btn>span {
+    color: black;
+}
+
+.login_btn:hover {
+    background-color: var(--xanh_la_cay);
+    outline: none;
+    color: white;
+    cursor: pointer;
+}
+
+.login_btn>span:hover {
+    color: white;
+}
+
+#cancel_login,
+#cancel_signup,
+#cancel_forgot,
+#cancel_setting {
+    position: absolute;
+    border-radius: 50%;
+    align-items: center;
+    top: 25px;
+    right: 25px;
+}
+
+#cancel_login i,
+#cancel_signup i,
+#cancel_forgot i,
+#cancel_setting i {
+    color: var(--xanh_la_cay);
+    font-weight: 600;
+    font-size: 20px;
+    text-align: center;
+}
+
+.login_box>span {
+    text-align: center;
+}
+
+.log_in_img {
+    width: 50%;
+    margin: 0 auto;
+    justify-content: center;
+    gap: 10%;
+    margin-top: 10px;
+}
+
+.log_in_img img {
+    width: 15%;
+}
+
+/*++++++++++++++++++++++++++ BOX SIGN UP +++++++++++++++++++++++++++++++++++++++*/
+/*+++++++++++++++++ Có tải sử dụng ở bên trên Log in rồi nên không cần nhiều lắm*/
+.signup_box {
+    position: absolute;
+    width: 30vw;
+    min-width: 300px;
+    background-color: black;
+    top: 15%;
+    border-radius: 1rem;
+    padding: 2.5vw 5vw;
+    opacity: -1;
+    scale: 0.1;
+}
+
+/*++++++++++++++++++++++++++ BOX FORGOT +++++++++++++++++++++++++++++++++++++++*/
+/*+++++++++++++++++ Có tải sử dụng ở bên trên Log in rồi nên không cần nhiều lắm*/
+.forgot_pass {
+    position: absolute;
+    width: 25vw;
+    min-width: 300px;
+    background-color: black;
+    top: 15%;
+    border-radius: 1rem;
+    padding: 2.5vw 5vw;
+    opacity: 0;
+    scale: 0.1;
+}
+
+.forgot_pass button {
+    margin-bottom: 20px;
+    margin-top: 0;
+}
+
+.forgot_pass span {
+    margin: 0 auto;
+}
+
+/* Tao hieu ung quay dieu chinh Tg dc */
+@keyframes quay {
+    0% {
+        transform: rotate(0deg)
+    }
+
+    100% {
+        transform: rotate(360deg)
+    }
+}
+
+#play_aud_big_img.spin,
+#play_aud_small_img.spin {
+    animation: quay 10s linear infinite;
+}
+
+
+/* ===============================================Phat nhac dạng nhỏ */
+.playmusic_small {
+    width: 100%;
+    justify-content: space-evenly;
+    background-color: var(--xanh_la_cay);
+    align-items: center;
+}
+
+#audio_info {
+    width: 35%;
+    font-size: var(--size_chu);
+    font-family: var(--font_chu);
+    font-weight: 600;
+    color: black;
+}
+
+#audio_small {
+    display: none;
+}
+
+.play_img {
+    width: 5%;
+    align-items: center;
+}
+
+.play_img img {
+    width: 100%;
+    border-radius: 50%;
+}
+
+.play_time {
+    width: 20%;
+}
+
+.play_time img {
+    width: 80%;
+    margin-left: 10%;
+}
+
+.play_control {
+    width: 15%;
+    font-size: calc(var(--size_chu) * 1.25);
+    justify-content: center;
+    gap: 10%;
+}
+
+/* ===============================================Phat nhac dạng BIG*/
+@media(min-width:1025px) {
+    .play_music_big {
+        width: 30%;
+    }
+
+    .play_music_big_head i {
+        font-size: calc(var(--size_chu) * 1.5);
+    }
+
+    .ipt_name,
+    .ipt_author {
+        font-size: (var(--size_chu));
+    }
+}
+
+@media(max-width:1024px) {
+    .play_music_big {
+        width: 60%;
+    }
+
+    .play_music_big_head i {
+        font-size: var(--size_chu);
+    }
+
+    .ipt_name,
+    .ipt_author {
+        font-size: calc(var(--size_chu) * 0.75);
+    }
+}
+
+.play_music_big {
+    position: absolute;
+    background-color: var(--xanh_la_cay);
+    border: 3px solid black;
+    top: 15%;
+    border-radius: 1rem;
+    padding: 1vh 0;
+    gap: 1vh;
+    transform: rotateY(90deg);
+}
+
+.play_music_big.appear {
+    transform: rotateY(0);
+}
+
+.play_music_big_img {
+    width: 100%;
+}
+
+.play_music_big_img img {
+    width: 60%;
+    margin-left: 20%;
+}
+
+.play_music_big_head {
+    justify-content: center;
+    gap: 75%;
+    margin-top: 2vh;
+}
+
+.info_play {
+    width: 80%;
+    margin: 0 auto;
+    justify-content: space-between;
+}
+
+.ipt_name {
+    font-weight: 600;
+    color: black;
+    text-transform: uppercase;
+}
+
+.info_play_text {
+    width: 70%;
+    align-items: center;
+}
+
+.music_time_line {
+    width: 80%;
+    margin: 0 auto;
+    align-items: center;
+}
+
+.music_time_line img {
+    width: 100%;
+}
+
+.play_big_control {
+    width: 80%;
+    justify-content: center;
+    margin: 0 auto;
+    gap: 10%;
+    margin-bottom: 1vh;
+}
+
+.play_big_control i {
+    font-size: calc(var(--size_chu) * 1.5);
+}
+
+.ipt_name,
+.ipt_author {
+    font-family: var(--font_chu);
+}
+
+
+#like {
+    color: red;
+}
+
+.play_music_big audio {
+    display: none;
+}
+
+/* ================= thong tin ca si*/
+.author_card {
+    position: fixed;
+    top: 15%;
+    padding: 2.5vh 0;
+    background-color: black;
+    border-radius: 1rem;
+    transform: rotateY(-90deg);
+    overflow-y: auto;
+    height: 50vh;
+    scale: 0.5;
+    z-index: -1;
+}
+
+@media(min-width:1025px) {
+    .author_card {
+        width: 50%;
+    }
+
+    .ac_top_info {
+        width: 50%;
+    }
+}
+
+@media(max-width:1024px) {
+    .author_card {
+        width: 80%;
+    }
+
+    .ac_top {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .ac_top_info {
+        width: 80%;
+        margin: 0 auto;
+    }
+}
+
+.author_card.appear {
+    transform: rotateY(0deg);
+    scale: 1;
+    z-index: 0;
+}
+
+.ac_top {
+    width: 100%;
+    margin-top: 5%;
+}
+
+.ac_top_img {
+    width: 45%;
+}
+
+.ac_top_img img {
+    width: 80%;
+    margin-left: 10%;
+    outline: 1px solid black;
+}
+
+.ac_top_info {
+    outline: 2px solid black;
+    border-radius: 2rem;
+    padding: 2.5% 0;
+    justify-content: start;
+}
+
+.ac_title {
+    margin: 0 auto 10%;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.ac_item {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.ac_var {
+    width: 30%;
+    font-weight: 600;
+}
+
+.ac_bottom {
+    width: 100%;
+}
+
+#ac_list {
+    width: 90%;
+    margin: 0 auto;
+    gap: 5vh;
+    outline: 2px solid black;
+    padding: 5vh 0;
+    border-radius: 2rem;
+}
+
+.ac_list_item span:nth-child(1) {
+    font-weight: 600;
+}
+
+.ac_list_item {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5%;
+    padding: 1%;
+    border-radius: 1rem;
+    background-color: rgb(216, 208, 208);
+}
+
+.ac_list_item span {
+    color: black;
+}
+
+.ac_list_item>img {
+    width: 10%;
+    outline: 1px solid black;
+}
+
+.ac_list_title {
+    font-weight: 600;
+    text-transform: uppercase;
+    text-align: center;
+    margin: 2% 0;
+}
+
+#close_author_card,
+#back_to_music {
+    position: fixed;
+    color: white;
+}
+
+#close_author_card {
+    left: 5%;
+}
+
+#back_to_music {
+    right: 5%;
+}
+
+/* ======================================Pop UP Setting*/
+.setting_popup {
+    position: absolute;
+    top: 15%;
+    border-radius: 2rem;
+    background-color: black;
+    padding: 2vh 0;
+    z-index: -1;
+    opacity: 0;
+    scale: 0.1;
+}
+
+@media(min-width:1025px) {
+    .setting_popup {
+        width: 35%;
+    }
+}
+
+@media(max-width:1024px) {
+    .setting_popup {
+        width: 80%;
+    }
+}
+
+.setting_popup.appear {
+    z-index: 3;
+    scale: 1;
+    opacity: 1;
+}
+
+.setting_popup>div {
+    margin-bottom: 2.5vh;
+}
+
+.theme {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.setting_title {
+    width: 100%;
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 5vh;
+}
+
+.theme_title,
+.language>span {
+    font-size: var(--size_chu);
+    font-weight: 600;
+}
+
+.theme_item {
+    width: 100%;
+    margin-left: 5%;
+}
+
+.language {
+    width: 90%;
+    margin: 0 auto;
+    justify-content: space-evenly;
+}
+
+.language>span {
+    width: 25%;
+}
+
+.lang_item {
+    width: 25%;
+}
+
+.lang_img {
+    width: 40%;
+    align-items: center;
+}
+
+.lang_img img {
+    width: 50%;
+    margin-left: 25%;
+    border-radius: 0rem;
+}
+
+.setting_items {
+    width: 90%;
+    margin: 0 auto;
+    padding: 1vh 0;
+    border-radius: 3rem;
+}
+
+.setting_items>i {
+    margin-left: 15%;
+}
+
+.setting_item_1 {
+    width: 75%;
+    justify-content: start;
+    gap: 2.5%;
+    margin-left: 5%;
+}
+
+.setting_items:hover {
+    background-color: gainsboro;
+    cursor: pointer;
+}
+
+.setting_items:hover * {
+    color: var(--xanh_la_cay);
+}

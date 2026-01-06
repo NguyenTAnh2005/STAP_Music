@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STAP MUSIC</title>
+    <!--========================================================  FONT CHU ROBOTO  ===================================================-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="./assets/Images/index/logo_music.jpg" sizes="32x32" type="image/png">
+    <!--========================================================       CSS         ===================================================-->
+    <link rel="stylesheet" href="./assets/CSS/main.css">
+    <link rel="stylesheet" href="./assets/CSS/base.css">
+    <link rel="stylesheet" href="./assets/CSS/theme.css">
+    <link rel="stylesheet" href="./assets/CSS/music_musician_type__obj.css">
+    <link rel="stylesheet" href="./assets/CSS/main_box.css">
+    <link rel="stylesheet" href="./assets/CSS/nav_home.css">
+    <link rel="stylesheet" href="./assets/CSS/nav_top.css">
+    <link rel="stylesheet" href="./assets/CSS/nav_playsit.css">
+    <link rel="stylesheet" href="./assets/CSS/nav_help.css">
+    <link rel="stylesheet" href="./assets/CSS/nav_musician.css">
+    <link rel="stylesheet" href="./assets/CSS/nav_type.css">
+    <!--========================================================     FONT ICON     ===================================================-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<body class="flex_column">
+    <div class="header flex_row">
+        <div class="logo">
+            <div class="logo_pic">
+                <img src="./assets/Images/index/logo_music.jpg">
+            </div>
+            <div class="logo_text">
+                <img src="./assets/Images/index/logo_text.jpg">
+            </div>
+        </div>
+        <div class="mid flex_column">
+            <div class="mid_top flex_row">
+                <div class="search_parent flex_row">
+                    <div class="search">
+                        <i class="fa-solid fa-magnifying-glass search_icon"></i>
+                    </div>
+                    <input type="text">
+                </div>
+                <div class="setting flex_row">
+                    <i class="fa-duotone fa-solid fa-gear fa-spin setting_icon"></i>
+                </div>
+            </div>
+            <div class="nav flex_row">
+                <a class="nav_item flex_row" href="" id="nav_home">
+                    <div class="icon_nav flex_row"><i class="fa-solid fa-house"></i></div>
+                    <div class="nav_text"><span class="span_navtext" id="Home">Home</span></div>
+                </a>
+                <a class="nav_item flex_row" href="#top" id="nav_top">
+                    <div class="icon_nav flex_row"><i class="fa-solid fa-fire"></i></div>
+                    <div class="nav_text"><span class="span_navtext" id="Top">Top</span></div>
+                </a>
+                <a class="nav_item flex_row" href="" id="nav_musician">
+                    <div class="icon_nav flex_row"><i class="fa-solid fa-user"></i></div>
+                    <div class="nav_text"><span class="span_navtext" id="Musician">Musician</span></div>
+                </a>
+                <a class="nav_item flex_row" href="" id="nav_type">
+                    <div class="icon_nav flex_row"><i class="fa-solid fa-music"></i></div>
+                    <div class="nav_text"><span class="span_navtext" id="Type">Type</span></div>
+                </a>
+                <a class="nav_item flex_row" href="" id="nav_playsit">
+                    <div class="icon_nav flex_row"><i class="fa-solid fa-folder-closed"></i></div>
+                    <div class="nav_text"><span class="span_navtext" id="Playsit">Playsit</span></div>
+                </a>
+                <a class="nav_item flex_row" href="" id="nav_help">
+                    <div class="icon_nav flex_row"><i class="fa-solid fa-circle-question"></i></div>
+                    <div class="nav_text"><span class="span_navtext" id="Help">Help</span></div>
+                </a>
+            </div>
+        </div>
+        <div class="account flex_column">
+            <i class="fa-solid fa-circle-user" id="account_icon"></i>
+        </div>
+        <form class="login_box flex_column" id="box_login">
+            <h1 class="title" id="Llog_inTitle">Log in</h1>
+            <label class="login_variable" for="email_accountname" id="Llog_in1_1">Email / Account name</label>
+            <input type="text" id="email_accountname" placeholder="Enter your email or account name">
+            <label class="login_variable" for="password" id="Llog_in2_1">Password</label>
+            <div class="pass">
+                <input type="password" class="password_input" id="password" placeholder="Enter your password">
+                <i class="fa-solid fa-eye see_pass" id="appear_pass"></i>
+            </div>
+            <div class="sign_up_link flex_row">
+                <span id="Llog_inL1A">You do not have an account?</span>
+                <a href="#signup" id="signup_link"><span id="Llog_inL1B">Sign Up</span></a>
+            </div>
+            <a id="forgotpass_link"><span id="Llog_inL2">Forgot your password?</span></a>
+            <button class="login_btn"><span id="Llog_inButtonEnd">Log in</span></button>
+            <span id="Llog_inL3">or</span>
+            <span id="Llog_inL4">Log in with</span>
+            <div class="log_in_img flex_row">
+                <img src="./assets/Images/index/facebook.png">
+                <img src="./assets/Images/index/google.png">
+            </div>
+            <div id="cancel_login"><i class="fa-solid fa-xmark"></i></div>
+        </form>
+        <form class="signup_box flex_column" id="box_signup">
+            <h1 class="title" id="Ssign_upTitle">Sign up</h1>
+            <div class="log_in_link flex_row">
+                <span id="Ssign_up0A">Already a member?</span>
+                <a href="#login" id="login_link"><span id="Ssign_up0B">Log in </span></a>
+            </div>
+            <label class="signup_variable" for="user_name" id="Ssign_up1_1">User name</label>
+            <input type="text" id="user_name" placeholder="Create user name">
+            <label class="signup_variable" for="email_name" id="Ssign_up2_1">Email</label>
+            <input type="text" id="email_name" placeholder="Enter your email">
+            <label class="signup_variable" for="pass" id="Ssign_up3_1">Password</label>
+            <div class="pass">
+                <input type="password" class="password_input" id="pass" placeholder="Craete your password">
+                <i class="fa-solid fa-eye see_pass" id="appear_pass"></i>
+            </div>
+            <label class="signup_variable" for="confirm" id="Ssign_up4_1">Confirm password</label>
+            <div class="pass">
+                <input type="password" class="password_input" id="confirm" placeholder="Confirm your">
+                <i class="fa-solid fa-eye see_pass" id="appear_pass"></i>
+            </div>
+            <button class="login_btn"><span id="Ssign_upButtonEnd">Sign up</span></button>
+            <div id="cancel_signup"><i class="fa-solid fa-xmark"></i></div>
+        </form>
+        <form class="forgot_pass flex_column" id="box_forgot">
+            <h1 class="title" id="FPforgot_passwordTitle">Forgot Pass</h1>
+            <label class="signup_variable" for="forgot_email_sdt" id="FPfrgot_password1_1">Email / Tel</label>
+            <input type="text" id="forgot_email_sdt" placeholder="Your email or telephone number">
+            <button class="login_btn"><span id="FPforgot_passwordSButton1">Send code</span></button>
+            <label class="signup_variable" for="forgot_code" id="FPforgot_password2_1">Received code</label>
+            <input type="text" id="forgot_code" placeholder="Input your code">
+            <button class="login_btn"><span id="FPforgot_passwordSButton2">Submit</span></button>
+            <span id="FPforgot_passwordL1">We're going to send the new password</span>
+            <span id="FPforgot_passwordL2">Please checking notification :D</span>
+            <div id="cancel_forgot"><i class="fa-solid fa-xmark"></i></div>
+        </form>
+        <div class="play_music_big flex_column">
+            <div class="play_music_big_head flex_row">
+                <i id="close_play_big" class="fa-solid fa-angle-down"></i>
+                <i id="open_author_info" class="fa-solid fa-circle-user"></i>
+            </div>
+            <div class="play_music_big_img"><img class="" id="play_aud_big_img" src="./assets/Images/index/logo.jpg">
+            </div>
+            <div class="info_play flex_row">
+                <i class="fa-regular fa-heart" id="like"></i>
+                <div class="info_play_text flex_column">
+                    <span class="ipt_name">Music Name</span>
+                    <span class="ipt_author">Music Author</span>
+                </div>
+                <i class="fa-regular fa-square-plus"></i>
+            </div>
+            <div class="music_time_line flex_column">
+                <span>00 : 30 / 03:14</span>
+                <img src="./assets/Images/index/music_time.png">
+            </div>
+            <div class="play_big_control flex_row">
+                <audio id="audio_big" src="" type="audio/mpeg" controls></audio>
+                <i class="fa-solid fa-backward"></i>
+                <i id="stop_resume_big" class="fa-solid fa-circle-play"></i>
+                <i class="fa-solid fa-forward"></i>
+            </div>
+        </div>
+        <div class="author_card" data-id="">
+            <i class="fa-solid fa-music" id="back_to_music"></i>
+            <i class="fa-solid fa-xmark" id="close_author_card"></i>
+            <div class="ac_top flex_row flex_row_wrap">
+                <div class="ac_top_img"><img src="./assets/Images/index/logo.jpg" id="ac_img"></div>
+                <div class="ac_top_info flex_column">
+                    <p class="ac_title">Thong tin ca nhan: </p>
+                    <div class="ac_item flex_row"><span class="ac_var">Name</span><span class="ac_val1"></span></div>
+                    <div class="ac_item flex_row"><span class="ac_var">Birth</span><span class="ac_val2"></span></div>
+                    <div class="ac_item flex_row"><span class="ac_var">Debut</span><span class="ac_val3"></span></div>
+                    <div class="ac_item flex_row"><span class="ac_var">From</span><span class="ac_val4"></span></div>
+                </div>
+            </div>
+
+            <div class="ac_bottom">
+                <p class="ac_list_title">Cac bai hat noi bat</p>
+                <div id="ac_list" class="flex_column">
+                </div>
+            </div>
+        </div>
+        <div class="setting_popup flex_column">
+            <p class="setting_title" id="Title">SETTING</p>
+            <div class="language flex_row">
+                <span id="Slanguage">Language</span>
+                <div class="lang_item flex_row">
+                    <input type="radio" name="lang" id="vi">
+                    <div class="lang_img flex_row"><img src="./assets/Images/index/vietnam.png"></div>
+                </div>
+                <div class="lang_item flex_row">
+                    <input type="radio" name="lang" id="en">
+                    <div class="lang_img flex_row"><img src="./assets/Images/index/uk.png"></div>
+                </div>
+            </div>
+            <div class="setting_items flex_row">
+                <div class="setting_item_1 flex_row">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <p id="Sintroduction">Introduction</p>
+                </div>
+
+                <i class="fa-solid fa-chevron-right"></i>
+            </div>
+            <div class="setting_items flex_row">
+                <div class="setting_item_1 flex_row">
+                    <i class="fa-solid fa-pen-to-square"></i>
+                    <p id="Supdate_acc_info">Upadet Account Info</p>
+                </div>
+                <i class="fa-solid fa-chevron-right"></i>
+            </div>
+            <div class="setting_items flex_row">
+                <div class="setting_item_1 flex_row">
+                    <i class="fa-solid fa-file"></i>
+                    <p id="Sagreement">Thoa thuan su dung</p>
+                </div>
+                <i class="fa-solid fa-chevron-right"></i>
+            </div>
+            <div class="setting_items flex_row">
+                <div class="setting_item_1 flex_row">
+                    <i class="fa-solid fa-shield"></i>
+                    <p id="Sterms">Chinh sach bao mat</p>
+                </div>
+                <i class="fa-solid fa-chevron-right"></i>
+            </div>
+            <div class="setting_items flex_row">
+                <div class="setting_item_1 flex_row">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    <p id="Slog_out">Log Out</p>
+                </div>
+                <i class="fa-solid fa-chevron-right"></i>
+            </div>
+            <div id="cancel_setting"><i class="fa-solid fa-xmark"></i></div>
+        </div>
+    </div>
+    <div id="main">
+
+    </div>
+    <div class="playmusic_small flex_row">
+        <div class="play_img flex_row"><img src="./assets/Images/index/logo.jpg" class="" id="play_aud_small_img">
+        </div>
+        <audio id="audio_small" src="" type="audio/mpeg" controls></audio>
+        <p id="audio_info"> MUSIC NAME - (MUSIC's AUTHOR)</p>
+        <div class="play_time"><img src="./assets/Images/index/music_time.png"></div>
+        <div class="play_control flex_row">
+            <i class="fa-solid fa-backward"></i>
+            <i id="stop_resume_small" class="fa-solid fa-circle-play"></i>
+            <i class="fa-solid fa-forward"></i>
+        </div>
+        <div id="open_play_big"><i class="fa-solid fa-angle-up"></i></div>
+    </div>
+    <div class="footer">
+        <div class="hotline flex_column">
+            <span class="title" id="Fframe1_Title">Thong tin lien he</span>
+            <p class="h1" id="Fframe1_1">STAP MUSIC</p>
+            <p class="h2" id="Fframe1_2">So 504, Dai lo Binh Duong, Hiep Thanh, Thu Dau Mot, Binh Duong</p>
+            <p class="h3" id="Fframe1_3">stapmusic@gmail.com</p>
+            <p class="h4" id="Fframe1_1">0328884320</p>
+        </div>
+        <div class="regulation flex_column">
+            <span class="title" id="Fframe2_Title">Quy dinh</span>
+            <p class="r1" id="Fframe2_1">Hop dong dien tu</p>
+            <p class="r2" id="Fframe2_2">Dieu khoan va dieu kien</p>
+            <p class="r3" id="Fframe2_3">Chinh sach bao ve thong tin ca nhan</p>
+        </div>
+        <div class="service flex_column">
+            <span class="title" id="Fframe3_Title">Dich vu</span>
+            <p class="s1" id="Fframe3_1">Thong tin ca nhan</p>
+            <p class="s2" id="Fframe3_2">Tim kiem nhac</p>
+            <p class="s3" id="Fframe3_3">Xep hang nhac</p>
+            <p class="s4" id="Fframe3_4">Cac nghe si</p>
+            <p class="s5" id="Fframe3_5">The Loai Nhac</p>
+            <p class="s6" id="Fframe3_6">Danh sach phat</p>
+            <p class="s7" id="Fframe3_7">Tro giup</p>
+        </div>
+        <div class="feedback flex_column">
+            <span class="title" id="Fframe4_Title">Phan hoi</span>
+            <p class="f1" id="Fframe4_1_1">Email</p>
+            <input type="text" id="email_input">
+            <p class="f2" id="Fframe4_1_2">So dien thoai</p>
+            <input type="tel" id="tel_input">
+            <p class="f3" id="Fframe4_1_3">Thong tin phan hoi</p>
+            <textarea rows="3" cols="50" id="mess"></textarea>
+            <button class="send" id="Fframe4_1_ButtonEnd">Gui phan hoi</button>
+        </div>
+        <div class="copyright flex_column">
+            <div class="copyright_content">
+                <p id="FlineEnd">Trang web duoc lay y tuong tu Spotify, nguon du lieu duoc tham khao tren Youtube,
+                    Internet.
+                </p>
+                <p id="FlineEnd2">Trang web tam thoi duoc su dung cho muc dich hoc tap</p>
+            </div>
+            <div class="copyright_img flex_row">
+                <img src="./assets/Images/index/internet.png">
+                <img src="./assets/Images/index/ytb.png">
+                <img src="./assets/Images/index/Spotify.jpg">
+            </div>
+        </div>
+
+    </div>
+
+    <!--=======================================================      JavaScript     ===================================================-->
+    <script src="./assets/JavaScript/main.js" defer></script>
+    <script src="./assets/JavaScript/oop.js" defer></script>
+    <script src="./assets/JavaScript/translate.js" defer></script>
+    <script src="./assets/JavaScript/loading_page.js" defer type="module"></script>
+</body>
+
+</html>

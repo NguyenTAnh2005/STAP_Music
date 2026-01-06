@@ -1,0 +1,22 @@
+{
+    "vi": {
+        "Ssign_upTitle": "Đăng Kí",
+        "Ssign_up0A": "Bạn đã là thành viên?",
+        "Ssign_up0B": "Đăng Nhập",
+        "Ssign_up1_1": "Tên Tài Khoản",
+        "Ssign_up2_1": "Email",
+        "Ssign_up3_1": "Mật Khẩu",
+        "Ssign_up4_1": "Nhập Lại Mật Khẩu",
+        "Ssign_upButtonEnd": "Đăng Kí"
+    },
+    "en": {
+        "Ssign_upTitle": "Sign Up",
+        "Ssign_up0A": "Already a member?",
+        "Ssign_up0B": "Log in",
+        "Ssign_up1_1": "User Name",
+        "Ssign_up2_1": "Email",
+        "Ssign_up3_1": "Password",
+        "Ssign_up4_1": "Confirm Password",
+        "Ssign_upButtonEnd": "Sign Up"
+    }
+}

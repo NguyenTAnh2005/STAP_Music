@@ -1,0 +1,20 @@
+{
+    "vi": {
+        "Title": "Cài đặt",
+        "Slanguage": "Ngôn ngữ: ",
+        "Sintroduction": "Giới thiệu",
+        "Supdate_acc_info": "Cập nhật thông tin tài khoản",
+        "Sagreement": "Thỏa thuận với người dùng",
+        "Sterms": "Chính sách bảo mật",
+        "Slog_out": "Đăng xuất"
+    },
+    "en": {
+        "Title": "Settings",
+        "Slanguage": "Language: ",
+        "Sintroduction": "Introduction",
+        "Supdate_acc_info": "Update Account Information",
+        "Sagreement": "User Agreement",
+        "Sterms": "Privacy Policy",
+        "Slog_out": "Log Out"
+    }
+}

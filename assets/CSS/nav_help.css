@@ -1,0 +1,59 @@
+.nav_help_content {
+    width: 100%;
+}
+
+.help_content span {
+    color: black;
+    line-height: 1.6;
+}
+
+@media(max-width:1024px) {
+    .help_content {
+        width: 80%;
+    }
+}
+
+@media(min-width:1025px) {
+    .help_content {
+        width: 65%;
+    }
+}
+
+.help_content {
+    margin: 5vh auto;
+    background-color: white;
+    border: 1px solid var(--xanh_la_cay);
+    border-radius: 1rem;
+    padding: 2%;
+}
+
+#LhelpL1,
+#LhelpL3,
+#LhelpL7 {
+    font-weight: 600;
+}
+
+#LhelpL2 {
+    font-style: italic;
+}
+
+#LhelpL3 {
+    margin-top: 5vh;
+}
+
+#LhelpL3,
+#LhelpL4,
+#LhelpL5,
+#LhelpL6 {
+    margin-left: 10%;
+}
+
+#LhelpL1,
+#LhelpL2,
+#LhelpL7 {
+    text-align: center;
+}
+
+#LhelpL7 {
+    margin-top: 5vh;
+}

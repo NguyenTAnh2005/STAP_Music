@@ -1,0 +1,72 @@
+[
+    {
+        "id": "t01",
+        "name": "POP",
+        "src": "assets/Images/Type/t01.png"
+    },
+    {
+        "id": "t02",
+        "name": "BALLAD",
+        "src": "assets/Images/Type/t02.png"
+    },
+    {
+        "id": "t03",
+        "name": "EDM",
+        "src": "assets/Images/Type/t03.png"
+    },
+    {
+        "id": "t04",
+        "name": "RAP",
+        "src": "assets/Images/Type/t04.png"
+    },
+    {
+        "id": "t05",
+        "name": "INDIE",
+        "src": "assets/Images/Type/t05.png"
+    },
+    {
+        "id": "t06",
+        "name": "R&B",
+        "src": "assets/Images/Type/t06.png"
+    },
+    {
+        "id": "t07",
+        "name": "SYNTHWAVE ",
+        "src": "assets/Images/Type/t07.png"
+    },
+    {
+        "id": "t08",
+        "name": "TRAP",
+        "src": "assets/Images/Type/t08.png"
+    },
+    {
+        "id": "t09",
+        "name": "ORCHESTRAL",
+        "src": "assets/Images/Type/t09.png"
+    },
+    {
+        "id": "t10",
+        "name": "ACOUSTIC",
+        "src": "assets/Images/Type/t10.png"
+    },
+    {
+        "id": "t11",
+        "name": "CÁCH MẠNG",
+        "src": "assets/Images/Type/t11.png"
+    },
+    {
+        "id": "t12",
+        "name": "DANCE",
+        "src": "assets/Images/Type/t12.png"
+    },
+    {
+        "id": "t13",
+        "name": "SOUL",
+        "src": "assets/Images/Type/t13.png"
+    },
+    {
+        "id": "t14",
+        "name": "FUSION ",
+        "src": "assets/Images/Type/t14.png"
+    }
+]

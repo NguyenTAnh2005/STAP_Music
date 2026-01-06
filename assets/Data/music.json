@@ -1,0 +1,542 @@
+[
+    {
+        "id": "m01",
+        "name": "Mang tiền về cho mẹ",
+        "release_date": "2019",
+        "id_author": "a01",
+        "id_type": "t04",
+        "src": "assets/Images/Music/m01.jpg",
+        "src_aud": "assets/Audio/vie_1.mp3"
+    },
+    {
+        "id": "m02",
+        "name": "Hai triệu năm",
+        "release_date": "2021",
+        "id_author": "a01",
+        "id_type": "t04",
+        "src": "assets/Images/Music/m02.jpg",
+        "src_aud": "assets/Audio/vie_1.mp3"
+    },
+    {
+        "id": "m03",
+        "name": "Muộn rồi sao còn",
+        "release_date": "29/04/2021",
+        "id_author": "a02",
+        "id_type": "t01",
+        "src": "assets/Images/Music/m03.jpg",
+        "src_aud": "assets/Audio/vie_1.mp3"
+    },
+    {
+        "id": "m04",
+        "name": "Chạy ngay đi",
+        "release_date": "12/05/2018",
+        "id_author": "a02",
+        "id_type": "t12",
+        "src": "assets/Images/Music/m04.jpg",
+        "src_aud": "assets/Audio/vie_1.mp3"
+    },
+    {
+        "id": "m05",
+        "name": "Cơn mưa ngang qua",
+        "release_date": "01/02/2012",
+        "id_author": "a02",
+        "id_type": "t12",
+        "src": "assets/Images/Music/m05.jpg",
+        "src_aud": "assets/Audio/vie_1.mp3"
+    },
+    {
+        "id": "m06",
+        "name": "Chúng ta của hiện tại",
+        "release_date": "20/12/2020",
+        "id_author": "a02",
+        "id_type": "t06",
+        "src": "assets/Images/Music/m06.jpg",
+        "src_aud": "assets/Audio/vie_2.mp3"
+    },
+    {
+        "id": "m07",
+        "name": "Lạc Trôi",
+        "release_date": "2017",
+        "id_author": "a02",
+        "id_type": "t05",
+        "src": "assets/Images/Music/m07.jpg",
+        "src_aud": "assets/Audio/vie_2.mp3"
+    },
+    {
+        "id": "m08",
+        "name": "Không Thể say",
+        "release_date": "2023",
+        "id_author": "a03",
+        "id_type": "t04",
+        "src": "assets/Images/Music/m08.jpg",
+        "src_aud": "assets/Audio/vie_2.mp3"
+    },
+    {
+        "id": "m09",
+        "name": "Vợ Người Ta",
+        "release_date": "2015",
+        "id_author": "a04",
+        "id_type": "t13",
+        "src": "assets/Images/Music/m09.jpg",
+        "src_aud": "assets/Audio/vie_2.mp3"
+    },
+    {
+        "id": "m10",
+        "name": "Một tình yêu đúng nghĩa",
+        "release_date": "2010",
+        "id_author": "a08",
+        "id_type": "t01",
+        "src": "assets/Images/Music/m10.jpg",
+        "src_aud": "assets/Audio/vie_2.mp3"
+    },
+    {
+        "id": "m11",
+        "name": "Có Chàng Trai Viết Trên Cây",
+        "release_date": "2016",
+        "id_author": "a04",
+        "id_type": "t02",
+        "src": "assets/Images/Music/m11.jpg",
+        "src_aud": "assets/Audio/vie_2.mp3"
+    },
+    {
+        "id": "m12",
+        "name": "Từ Đó",
+        "release_date": "2019",
+        "id_author": "a04",
+        "id_type": "t02",
+        "src": "assets/Images/Music/m12.jpg",
+        "src_aud": "assets/Audio/vie_2.mp3"
+    },
+    {
+        "id": "m13",
+        "name": "Chuyện Như Chưa Bắt Đẩu",
+        "release_date": "2011",
+        "id_author": "a05",
+        "id_type": "t02",
+        "src": "assets/Images/Music/m13.jpg",
+        "src_aud": "assets/Audio/vie_3.mp3"
+    },
+    {
+        "id": "m14",
+        "name": "Người hãy quên em đi",
+        "release_date": "2017",
+        "id_author": "a05",
+        "id_type": "t02",
+        "src": "assets/Images/Music/m14.jpg",
+        "src_aud": "assets/Audio/vie_3.mp3"
+    },
+    {
+        "id": "m15",
+        "name": "Rằng em mãi ở bên",
+        "release_date": "2014",
+        "id_author": "a06",
+        "id_type": "t02",
+        "src": "assets/Images/Music/m15.jpg",
+        "src_aud": "assets/Audio/vie_3.mp3"
+    },
+    {
+        "id": "m16",
+        "name": "Gửi xa anh nhớ",
+        "release_date": "2016",
+        "id_author": "a06",
+        "id_type": "t02",
+        "src": "assets/Images/Music/m16.jpg",
+        "src_aud": "assets/Audio/vie_3.mp3"
+    },
+    {
+        "id": "m17",
+        "name": "Mình yêu nhau đi",
+        "release_date": "2013",
+        "id_author": "a06",
+        "id_type": "t01",
+        "src": "assets/Images/Music/m17.jpg",
+        "src_aud": "assets/Audio/vie_3.mp3"
+    },
+    {
+        "id": "m18",
+        "name": "Đi Đu Đưa Đi",
+        "release_date": "2019",
+        "id_author": "a06",
+        "id_type": "t01",
+        "src": "assets/Images/Music/m18.jpg",
+        "src_aud": "assets/Audio/vie_3.mp3"
+    },
+    {
+        "id": "m19",
+        "name": "Anh đã quen với cô đơn ",
+        "release_date": "2016",
+        "id_author": "a07",
+        "id_type": "t05",
+        "src": "assets/Images/Music/m19.jpg",
+        "src_aud": "assets/Audio/vie_4.mp3"
+    },
+    {
+        "id": "m20",
+        "name": "Đi thật xa để trở về",
+        "release_date": "2017",
+        "id_author": "a07",
+        "id_type": "t05",
+        "src": "assets/Images/Music/m20.jpg",
+        "src_aud": "assets/Audio/vie_4.mp3"
+    },
+    {
+        "id": "m21",
+        "name": "Phía Sau Một Cô Gái ",
+        "release_date": "2016",
+        "id_author": "a07",
+        "id_type": "t02",
+        "src": "assets/Images/Music/m21.jpg",
+        "src_aud": "assets/Audio/vie_4.mp3"
+    },
+    {
+        "id": "m22",
+        "name": "Không Cảm xúc ",
+        "release_date": "2013",
+        "id_author": "a08",
+        "id_type": "t14",
+        "src": "assets/Images/Music/m22.jpg",
+        "src_aud": "assets/Audio/vie_1.mp3"
+    },
+    {
+        "id": "m23",
+        "name": "Nơi ấy con tìm về ",
+        "release_date": "2014",
+        "id_author": "a08",
+        "id_type": "t02",
+        "src": "assets/Images/Music/m23.jpg",
+        "src_aud": "assets/Audio/vie_4.mp3"
+    },
+    {
+        "id": "m24",
+        "name": "Con xin sám hối ",
+        "release_date": "2015",
+        "id_author": "a08",
+        "id_type": "t10",
+        "src": "assets/Images/Music/m24.jpg",
+        "src_aud": "assets/Audio/vie_4.mp3"
+    },
+    {
+        "id": "m25",
+        "name": "Hơn Cả Yêu ",
+        "release_date": "2020",
+        "id_author": "a09",
+        "id_type": "t02",
+        "src": "assets/Images/Music/m25.jpg",
+        "src_aud": "assets/Audio/vie_5.mp3"
+    },
+    {
+        "id": "m26",
+        "name": "CHĂM EM MỘT ĐỜI ",
+        "release_date": "2021",
+        "id_author": "a09",
+        "id_type": "t02",
+        "src": "assets/Images/Music/m26.jpg",
+        "src_aud": "assets/Audio/vie_5.mp3"
+    },
+    {
+        "id": "m27",
+        "name": "Đóa hoa phù du cuối cùng",
+        "release_date": "2022",
+        "id_author": "a09",
+        "id_type": "t02",
+        "src": "assets/Images/Music/m27.jpg",
+        "src_aud": "assets/Audio/vie_5.mp3"
+    },
+    {
+        "id": "m28",
+        "name": "Em Gì Ơi ",
+        "release_date": "2019",
+        "id_author": "a10",
+        "id_type": "t03",
+        "src": "assets/Images/Music/m28.jpg",
+        "src_aud": "assets/Audio/vie_5.mp3"
+    },
+    {
+        "id": "m29",
+        "name": "Hoa Hải Đường ",
+        "release_date": "2020",
+        "id_author": "a10",
+        "id_type": "t08",
+        "src": "assets/Images/Music/m29.jpg",
+        "src_aud": "assets/Audio/vie_5.mp3"
+    },
+    {
+        "id": "m30",
+        "name": "Anh Nhà Ở Đâu Thế ",
+        "release_date": "2019",
+        "id_author": "a11",
+        "id_type": "t01",
+        "src": "assets/Images/Music/m30.jpg",
+        "src_aud": "assets/Audio/vie_5.mp3"
+    },
+    {
+        "id": "m31",
+        "name": "Shay Nắng",
+        "release_date": "2020",
+        "id_author": "a11",
+        "id_type": "t01",
+        "src": "assets/Images/Music/m31.jpg",
+        "src_aud": "assets/Audio/vie_6.mp3"
+    },
+    {
+        "id": "m32",
+        "name": "Tình Lỡ ",
+        "release_date": "2011",
+        "id_author": "a12",
+        "id_type": "t10",
+        "src": "assets/Images/Music/m32.jpg",
+        "src_aud": "assets/Audio/vie_6.mp3"
+    },
+    {
+        "id": "m33",
+        "name": "Tổ Quốc Gọi Tên Mình ",
+        "release_date": "2011",
+        "id_author": "a13",
+        "id_type": "t10",
+        "src": "assets/Images/Music/m33.jpg",
+        "src_aud": "assets/Audio/vie_6.mp3"
+    },
+    {
+        "id": "m34",
+        "name": "Chiếc Khăn Gió Ấm ",
+        "release_date": "2007",
+        "id_author": "a14",
+        "id_type": "t10",
+        "src": "assets/Images/Music/m34.jpg",
+        "src_aud": "assets/Audio/vie_6.mp3"
+    },
+    {
+        "id": "m35",
+        "name": "Nơi Tình Yêu Bắt Đầu ",
+        "release_date": "2011",
+        "id_author": "a15",
+        "id_type": "t06",
+        "src": "assets/Images/Music/m35.jpg",
+        "src_aud": "assets/Audio/vie_6.mp3"
+    },
+    {
+        "id": "m36",
+        "name": "Tháng Tư Là Lời Nói Dối Của Em  ",
+        "release_date": "2016",
+        "id_author": "a16",
+        "id_type": "t05",
+        "src": "assets/Images/Music/m36.jpg",
+        "src_aud": "assets/Audio/vie_6.mp3"
+    },
+    {
+        "id": "m37",
+        "name": "I want to you know ",
+        "release_date": "23/2/2015",
+        "id_author": "a17",
+        "id_type": "t03",
+        "src": "assets/Images/Music/m37.jpg",
+        "src_aud": "assets/Audio/for_1.mp3"
+    },
+    {
+        "id": "m38",
+        "name": "Royalty",
+        "release_date": "2018",
+        "id_author": "a18",
+        "id_type": "t02",
+        "src": "assets/Images/Music/m38.jpg",
+        "src_aud": "assets/Audio/for_1.mp3"
+    },
+    {
+        "id": "m39",
+        "name": "Dreams",
+        "release_date": "2018",
+        "id_author": "a19",
+        "id_type": "t03",
+        "src": "assets/Images/Music/m39.jpg",
+        "src_aud": "assets/Audio/for_1.mp3"
+    },
+    {
+        "id": "m40",
+        "name": "Fearless",
+        "release_date": "2017",
+        "id_author": "a19",
+        "id_type": "t03",
+        "src": "assets/Images/Music/m40.jpg",
+        "src_aud": "assets/Audio/for_1.mp3"
+    },
+    {
+        "id": "m41",
+        "name": "After dark  ",
+        "release_date": "2014",
+        "id_author": "a20",
+        "id_type": "t07",
+        "src": "assets/Images/Music/m41.jpg",
+        "src_aud": "assets/Audio/for_1.mp3"
+    },
+    {
+        "id": "m42",
+        "name": "Walk Thru fire ",
+        "release_date": "2018",
+        "id_author": "a21",
+        "id_type": "t03",
+        "src": "assets/Images/Music/m42.jpg",
+        "src_aud": "assets/Audio/for_1.mp3"
+    },
+    {
+        "id": "m43",
+        "name": "Way back ",
+        "release_date": "2021",
+        "id_author": "a21",
+        "id_type": "t03",
+        "src": "assets/Images/Music/m43.jpg",
+        "src_aud": "assets/Audio/for_2.mp3"
+    },
+    {
+        "id": "m44",
+        "name": "Love Yourself",
+        "release_date": "09/11/2015",
+        "id_author": "a27",
+        "id_type": "t06",
+        "src": "assets/Images/Music/m44.jpg",
+        "src_aud": "assets/Audio/for_2.mp3"
+    },
+    {
+        "id": "m45",
+        "name": "Nevada",
+        "release_date": "2016",
+        "id_author": "a21",
+        "id_type": "t03",
+        "src": "assets/Images/Music/m45.jpg",
+        "src_aud": "assets/Audio/for_2.mp3"
+    },
+    {
+        "id": "m46",
+        "name": "Close to the Sun ",
+        "release_date": "10/5/2019",
+        "id_author": "a22",
+        "id_type": "t03",
+        "src": "assets/Images/Music/m46.jpg",
+        "src_aud": "assets/Audio/for_2.mp3"
+    },
+    {
+        "id": "m47",
+        "name": "Fly Away ",
+        "release_date": "2017",
+        "id_author": "a22",
+        "id_type": "t03",
+        "src": "assets/Images/Music/m47.jpg",
+        "src_aud": "assets/Audio/for_2.mp3"
+    },
+    {
+        "id": "m48",
+        "name": "Call of slience ",
+        "release_date": "2016",
+        "id_author": "a28",
+        "id_type": "t09",
+        "src": "assets/Images/Music/m48.jpg",
+        "src_aud": "assets/Audio/for_2.mp3"
+    },
+    {
+        "id": "m49",
+        "name": "Tinh vệ ",
+        "release_date": "2020",
+        "id_author": "a28",
+        "id_type": "t09",
+        "src": "assets/Images/Music/m49.jpg",
+        "src_aud": "assets/Audio/for_3.mp3"
+    },
+    {
+        "id": "m50",
+        "name": "Rasputin",
+        "release_date": "2021",
+        "id_author": "a28",
+        "id_type": "t09",
+        "src": "assets/Images/Music/m50.jpg",
+        "src_aud": "assets/Audio/for_3.mp3"
+    },
+    {
+        "id": "m51",
+        "name": "Someone Like You",
+        "release_date": "24/1/2011",
+        "id_author": "a23",
+        "id_type": "t02",
+        "src": "assets/Images/Music/m51.jpg",
+        "src_aud": "assets/Audio/for_3.mp3"
+    },
+    {
+        "id": "m52",
+        "name": "Rolling in the Deep",
+        "release_date": "29/11/2010",
+        "id_author": "a23",
+        "id_type": "t01",
+        "src": "assets/Images/Music/m52.jpg",
+        "src_aud": "assets/Audio/for_3.mp3"
+    },
+    {
+        "id": "m53",
+        "name": "Hello",
+        "release_date": "23/10/2015",
+        "id_author": "a23",
+        "id_type": "t02",
+        "src": "assets/Images/Music/m53.jpg",
+        "src_aud": "assets/Audio/for_3.mp3"
+    },
+    {
+        "id": "m54",
+        "name": "Love Me Like You Do",
+        "release_date": "7/1/2015",
+        "id_author": "a24",
+        "id_type": "t01",
+        "src": "assets/Images/Music/m54.jpg",
+        "src_aud": "assets/Audio/for_3.mp3"
+    },
+    {
+        "id": "m55",
+        "name": "Perfect",
+        "release_date": "26/09/2017",
+        "id_author": "a25",
+        "id_type": "t02",
+        "src": "assets/Images/Music/m55.jpg",
+        "src_aud": "assets/Audio/for_4.mp3"
+    },
+    {
+        "id": "m56",
+        "name": "Thinking Out Loud",
+        "release_date": "24/09/2014",
+        "id_author": "a25",
+        "id_type": "t02",
+        "src": "assets/Images/Music/m56.jpg",
+        "src_aud": "assets/Audio/for_4.mp3"
+    },
+    {
+        "id": "m57",
+        "name": "Shape of You",
+        "release_date": " 6/1/2017",
+        "id_author": "a25",
+        "id_type": "t01",
+        "src": "assets/Images/Music/m57.jpg",
+        "src_aud": "assets/Audio/for_4.mp3"
+    },
+    {
+        "id": "m58",
+        "name": "Stay",
+        "release_date": "9/7/2021",
+        "id_author": "a26",
+        "id_type": "t01",
+        "src": "assets/Images/Music/m58.jpg",
+        "src_aud": "assets/Audio/for_4.mp3"
+    },
+    {
+        "id": "m59",
+        "name": "Baby ",
+        "release_date": "18/1/2010",
+        "id_author": "a27",
+        "id_type": "t01",
+        "src": "assets/Images/Music/m59.jpg",
+        "src_aud": "assets/Audio/for_4.mp3"
+    },
+    {
+        "id": "m60",
+        "name": "Honest",
+        "release_date": "29/4/2022",
+        "id_author": "a27",
+        "id_type": "t01",
+        "src": "assets/Images/Music/m60.jpg",
+        "src_aud": "assets/Audio/for_4.mp3"
+    }
+]

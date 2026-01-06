@@ -1,0 +1,68 @@
+.nav_top_content {
+    width: 80%;
+    padding: 5vh 5%;
+    border: 3px solid white;
+    border-radius: 1rem;
+    margin: 5vh auto;
+    gap: 5vh;
+}
+
+.nav_top_content>div {
+    width: 100%;
+}
+
+.top_content_list {
+    gap: 5vh;
+}
+
+.top_content_title {
+    border-bottom: 1px solid white;
+}
+
+.top_content_title span {
+    text-align: center;
+}
+
+.tcli {
+    width: 100%;
+}
+
+.tcli:hover {
+    background-color: rgb(149, 145, 145);
+    border-radius: 3rem;
+}
+
+.tcli>span:nth-child(2) {
+    align-items: center;
+    gap: 10%
+}
+
+.tcli>span:nth-child(2)>img {
+    width: 10%;
+    border-radius: 50%;
+    padding: 1%;
+}
+
+.top_content_title>span:nth-child(1),
+.tcli>span:nth-child(1) {
+    text-align: center;
+    width: 10%;
+}
+
+.top_content_title>span:nth-child(2),
+.tcli>span:nth-child(2) {
+    width: 40%;
+    text-align: center;
+}
+
+.top_content_title>span:nth-child(3),
+.tcli>span:nth-child(3) {
+    width: 35%;
+    text-align: center;
+}
+
+.top_content_title>span:nth-child(4),
+.tcli>span:nth-child(4) {
+    width: 15%;
+    text-align: center;
+}

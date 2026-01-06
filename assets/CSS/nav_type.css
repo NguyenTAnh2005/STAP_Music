@@ -1,0 +1,38 @@
+.nav_type_content {
+    width: 100%;
+    gap: 2.5vw;
+    padding: 5vw 0;
+}
+
+.nav_type_content>div {
+    position: relative;
+    width: 90%;
+    margin: 0 auto;
+    outline: 2px solid black;
+    border-radius: 1rem;
+    display: grid;
+    padding: 5vw 0;
+    justify-content: center;
+    align-items: center;
+
+}
+
+@media(min-width:1025px) {
+    .nav_type_content>div {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}
+
+@media(max-width:1024px) {
+    .nav_type_content>div {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.type_title {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 2rem;
+}

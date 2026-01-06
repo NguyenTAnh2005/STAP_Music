@@ -1,0 +1,33 @@
+.nav_playsit_content {
+    width: 95%;
+    margin: 0 auto;
+    gap: 5vw;
+    padding: 5vw 0;
+}
+
+#playsit {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.PL_me {
+    width: 20%;
+    gap: 1vh;
+}
+
+.PL_me img {
+    width: 75%;
+    margin-left: 12.5%;
+    border-radius: 1rem;
+    outline: 1px solid white;
+}
+
+.PL_me span {
+    text-align: center;
+}
+
+.playsit_title {
+    font-size: 1.5vw;
+    font-weight: 600;
+    margin-bottom: 5vh;
+}

@@ -1,0 +1,310 @@
+[
+    {
+        "id": "a01",
+        "name": "Đen Vâu",
+        "birth": "13/05/1989",
+        "debut_date": "2009",
+        "hometown": [
+            "Ha Long",
+            "Viet Nam"
+        ],
+        "src": "assets/Images/Musician/a01.png"
+    },
+    {
+        "id": "a02",
+        "name": "Sơn Tùng M-TP",
+        "birth": "05/07/1994",
+        "debut_date": "2012",
+        "hometown": [
+            "Thai Binh",
+            "Viet Nam"
+        ],
+        "src": "assets/Images/Musician/a02.png"
+    },
+    {
+        "id": "a03",
+        "name": "Hieu Thu Hai",
+        "birth": "28/09/1999",
+        "debut_date": "2018",
+        "hometown": [
+            "TP HCM",
+            "Viet Nam"
+        ],
+        "src": "assets/Images/Musician/a03.png"
+    },
+    {
+        "id": "a04",
+        "name": "Phan Mạnh Quỳnh",
+        "birth": "10/01/1990",
+        "debut_date": "2009",
+        "hometown": [
+            "Nghe An",
+            "Viet Nam"
+        ],
+        "src": "assets/Images/Musician/a04.png"
+    },
+    {
+        "id": "a05",
+        "name": "Mỹ Tâm",
+        "birth": "16/01/1981",
+        "debut_date": "1999",
+        "hometown": [
+            "Da Nang",
+            "Viet Nam"
+        ],
+        "src": "assets/Images/Musician/a05.png"
+    },
+    {
+        "id": "a06",
+        "name": "Bích Phương ",
+        "birth": "30/9/1989",
+        "debut_date": "2010",
+        "hometown": [
+            "Quang Ninh",
+            "Viet Nam"
+        ],
+        "src": "assets/Images/Musician/a06.png"
+    },
+    {
+        "id": "a07",
+        "name": "Soobin",
+        "birth": "10/09/1992",
+        "debut_date": "2010",
+        "hometown": [
+            "Ha Noi",
+            "Viet Nam"
+        ],
+        "src": "assets/Images/Musician/a07.png"
+    },
+    {
+        "id": "a08",
+        "name": "Hồ Quang Hiếu",
+        "birth": "20/09/1986",
+        "debut_date": "2008",
+        "hometown": [
+            "Buon Ma Thuot",
+            "Viet Nam"
+        ],
+        "src": "assets/Images/Musician/a08.png"
+    },
+    {
+        "id": "a09",
+        "name": "Đức Phúc",
+        "birth": "15/10/1996",
+        "debut_date": "2015",
+        "hometown": [
+            "Ha Noi",
+            "Viet Nam"
+        ],
+        "src": "assets/Images/Musician/a09.png"
+    },
+    {
+        "id": "a10",
+        "name": "Jack ",
+        "birth": "12/04/1997",
+        "debut_date": "2018",
+        "hometown": [
+            "Ben Tre",
+            "Viet Nam"
+        ],
+        "src": "assets/Images/Musician/a10.png"
+    },
+    {
+        "id": "a11",
+        "name": "Amee",
+        "birth": "23/3/2000",
+        "debut_date": "2019",
+        "hometown": [
+            "Ha Noi",
+            "Viet Nam"
+        ],
+        "src": "assets/Images/Musician/a11.png"
+    },
+    {
+        "id": "a12",
+        "name": "Lệ Quyên",
+        "birth": "02/04/1981",
+        "debut_date": "1999",
+        "hometown": [
+            "Ha Noi",
+            "Viet Nam"
+        ],
+        "src": "assets/Images/Musician/a12.png"
+    },
+    {
+        "id": "a13",
+        "name": "Tùng Dương",
+        "birth": "18/09/1983",
+        "debut_date": "2004",
+        "hometown": [
+            "Ha Bac",
+            "Viet Nam"
+        ],
+        "src": "assets/Images/Musician/a13.png"
+    },
+    {
+        "id": "a14",
+        "name": "Khánh Phương",
+        "birth": "04/11/1981",
+        "debut_date": "2006",
+        "hometown": [
+            "TP HCM",
+            "Viet Nam"
+        ],
+        "src": "assets/Images/Musician/a14.png"
+    },
+    {
+        "id": "a15",
+        "name": "Bằng Kiều",
+        "birth": "13/07/1973",
+        "debut_date": "1989",
+        "hometown": [
+            "Ha Noi",
+            "Viet Nam"
+        ],
+        "src": "assets/Images/Musician/a15.png"
+    },
+    {
+        "id": "a16",
+        "name": "Hà Anh Tuấn",
+        "birth": "17/12/1984",
+        "debut_date": "2006",
+        "hometown": [
+            "TP HCM",
+            "Viet Nam"
+        ],
+        "src": "assets/Images/Musician/a16.png"
+    },
+    {
+        "id": "a17",
+        "name": "Zedd ",
+        "birth": "02/09/1989",
+        "debut_date": "2002",
+        "hometown": [
+            "Kaiserslautern",
+            "Đức"
+        ],
+        "src": "assets/Images/Musician/a17.png"
+    },
+    {
+        "id": "a18",
+        "name": "Egzod",
+        "birth": "null",
+        "debut_date": "2017",
+        "hometown": [
+            "Florida",
+            "United States"
+        ],
+        "src": "assets/Images/Musician/a18.png"
+    },
+    {
+        "id": "a19",
+        "name": "Lost Sky",
+        "birth": "null",
+        "debut_date": "2016",
+        "hometown": [
+            "Zabok",
+            "Croatia"
+        ],
+        "src": "assets/Images/Musician/a19.png"
+    },
+    {
+        "id": "a20",
+        "name": "Mr.Kitty",
+        "birth": "25/03/1992",
+        "debut_date": "2005",
+        "hometown": [
+            " Texas",
+            "U.S"
+        ],
+        "src": "assets/Images/Musician/a20.png"
+    },
+    {
+        "id": "a21",
+        "name": "Vicetone",
+        "birth": "null",
+        "debut_date": "2012",
+        "hometown": [
+            "Groningen",
+            " Hà Lan"
+        ],
+        "src": "assets/Images/Musician/a21.png"
+    },
+    {
+        "id": "a22",
+        "name": "TheFatRat",
+        "birth": "01/06/1979",
+        "debut_date": "2001",
+        "hometown": [
+            "  Lower Saxony",
+            "Germany"
+        ],
+        "src": "assets/Images/Musician/a22.png"
+    },
+    {
+        "id": "a23",
+        "name": "Adele",
+        "birth": "05/05/1988",
+        "debut_date": "2006",
+        "hometown": [
+            " Luan Đon",
+            "Anh"
+        ],
+        "src": "assets/Images/Musician/a23.png"
+    },
+    {
+        "id": "a24",
+        "name": "Ellie Goulding",
+        "birth": "30/12/1986",
+        "debut_date": "2009",
+        "hometown": [
+            "Hereford",
+            "Anh"
+        ],
+        "src": "assets/Images/Musician/a24.png"
+    },
+    {
+        "id": "a25",
+        "name": "Ed Sheeran",
+        "birth": "17/02/1991",
+        "debut_date": "2004",
+        "hometown": [
+            "Tây Yorkshire",
+            "Anh "
+        ],
+        "src": "assets/Images/Musician/a25.png"
+    },
+    {
+        "id": "a26",
+        "name": "The Kid Laroi",
+        "birth": "17/08/2003",
+        "debut_date": "2018",
+        "hometown": [
+            "New South Wales",
+            "Australia "
+        ],
+        "src": "assets/Images/Musician/a26.png"
+    },
+    {
+        "id": "a27",
+        "name": "Justin Bieber",
+        "birth": "01/03/1994",
+        "debut_date": "2007",
+        "hometown": [
+            "London",
+            "Canada"
+        ],
+        "src": "assets/Images/Musician/a27.png"
+    },
+    {
+        "id": "a28",
+        "name": "Japandee Remix",
+        "birth": "15/10/2000",
+        "debut_date": "null",
+        "hometown": [
+            "null",
+            "Viet Nam"
+        ],
+        "src": "assets/Images/Musician/a28.png"
+    }
+]

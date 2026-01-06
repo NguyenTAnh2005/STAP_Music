@@ -1,0 +1,130 @@
+@media(min-width:1025px) {
+    #music_list {
+        display: grid;
+        justify-content: center;
+        align-items: center;
+        grid-template-columns: 20% 20% 20% 20%;
+        grid-template-rows: repeat(3, 1fr);
+        gap: 5vh 5%;
+    }
+
+    #musician_list {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        grid-template-rows: 1fr;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #type_list {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+@media(max-width:1024px) {
+
+    #music_list {
+        display: grid;
+        justify-content: center;
+        align-items: center;
+        grid-template-columns: 30% 30% 30%;
+        grid-template-rows: repeat(4, 1fr);
+        gap: 5vh 3.3%;
+    }
+
+    #musician_list {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        grid-template-rows: 1fr;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #type_list {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        justify-content: center;
+        align-items: center;
+    }
+
+}
+
+.nav_home_content>div {
+    background-color: black;
+    border: 1px solid white;
+    width: 100%;
+    border-radius: 1rem;
+}
+
+.next,
+.pre {
+    position: absolute;
+    width: calc(var(--size_chu) * 2);
+    height: calc(var(--size_chu) * 2);
+    z-index: 1;
+    border-radius: 50%;
+    background-color: var(--xanh_la_cay);
+    align-items: center;
+    justify-content: center;
+}
+
+.next>i,
+.pre>i {
+    color: black;
+}
+
+.music_content {
+    position: relative;
+    padding-bottom: 5vh;
+}
+
+.musician_content {
+    position: relative;
+    padding-bottom: 5vh;
+}
+
+.type_content {
+    position: relative;
+    padding-bottom: 5vh;
+}
+
+.next {
+    right: 0;
+    top: 50%;
+}
+
+.pre {
+    left: 0;
+    top: calc(50%);
+}
+
+.nav_home_content {
+    width: 95%;
+    margin: 10vh auto 10vh;
+    gap: 10vh;
+}
+
+.nav_home_content>div>div:nth-child(1) {
+    width: 95%;
+    margin: 0 auto;
+    justify-content: space-between;
+    margin-bottom: 5vh;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.nav_home_content>div>div:nth-child(1)>span {
+    font-size: calc(var(--size_chu) * 1.25);
+    font-family: var(--font_chu);
+    margin-top: 2.5vh;
+}
+
+.nav_home_content>div>div:nth-child(2) {
+    flex-wrap: wrap;
+    width: 95%;
+    margin: 0 auto;
+    gap: 2%;
+}

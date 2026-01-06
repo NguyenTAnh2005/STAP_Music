@@ -1,0 +1,40 @@
+input:hover {
+    cursor: pointer;
+}
+
+@media(min-width:1025px) {
+    :root {
+        --size_chu: 1vw;
+        --xanh_la_cay: rgb(8, 228, 8);
+        --font_chu: "Roboto", sans-serif;
+    }
+}
+
+@media(max-width:1024px) {
+    :root {
+        --size_chu: 0.75rem;
+        --xanh_la_cay: rgb(8, 228, 8);
+        --font_chu: "Roboto", sans-serif;
+    }
+}
+
+p,
+h1,
+label,
+span {
+    font-size: var(--size_chu);
+}
+
+p,
+span,
+label,
+h1 {
+    color: white;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    transition: all 0.2s linear;
+    font-family: var(--font_chu);
+}

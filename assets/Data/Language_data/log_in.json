@@ -1,0 +1,24 @@
+{
+    "vi": {
+        "Llog_inTitle": "Đăng Nhập",
+        "Llog_in1_1": "Email/Tên Tài Khoản",
+        "Llog_in2_1": "Mật Khẩu",
+        "Llog_inL1A": "Bạn chưa có tài khoản?",
+        "Llog_inL1B": "Đăng Kí",
+        "Llog_inL2": "Quên mật khẩu?",
+        "Llog_inButtonEnd": "Đăng Nhập",
+        "Llog_inL3": "hoặc",
+        "Llog_inL4": "Đăng Nhập với"
+    },
+    "en": {
+        "Llog_inTitle": "Log In",
+        "Llog_in1_1": "Email/Account Name",
+        "Llog_in2_1": "Password",
+        "Llog_inL1A": "You do not have an account?",
+        "Llog_inL1B": "Sign Up",
+        "Llog_inL2": "Forgot Password?",
+        "Llog_inButtonEnd": "Log In",
+        "Llog_inL3": "or",
+        "Llog_inL4": "Log In with"
+    }
+}
